@@ -1,0 +1,5 @@
+When the user clicks on the particular book result  from the search results, then it redirects to /bookpage where the details method gets executed. In this method:
+* Firstly, get the isbn number from the book result.
+* Query the books table from the database for the isbn related details.
+* Display the details of the isbn on the web page by rendering to bookpage.html.
+* If there are any reviews related to that isbn in the review table in the database then those details also get displayed on the bookpage.
