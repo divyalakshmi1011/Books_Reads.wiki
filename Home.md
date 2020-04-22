@@ -1,6 +1,6 @@
 Welcome to the Books_Reads wiki!
-**Search:**
 
+**Search:**
 When a user gets logged into website, the user can search books in the following way:
 * There will be a dropdown button to select one of the options from isbn number, title of the book, author, year of publication.
 * If nothing is selected, the users will get a message “Select an attribute”.
