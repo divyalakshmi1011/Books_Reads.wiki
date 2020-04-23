@@ -9,5 +9,5 @@ When a user gets logged into website, the user can search books in the following
 * As soon as the user searches and click on the search button, the user will be redirected to "/search" page, where user can see the books.
 
 # Testing:
-* If nothing is selected among the provided options from the drop down box, the users will get a message “Select an option”.
-* If the user gives any invalid book name or isbn number or author name, the user will get a message “Give valid information”.
+* Test case to check if one of the options from the drop down box is selected or not. If not "select a valid option" message has to be displayed.
+* Test case to check if the user has given valid information. Else, user should get a message “Give valid information”.
