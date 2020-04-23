@@ -5,7 +5,7 @@ When a user gets logged into website, the user can search books in the following
 # Implementation:
 * There will a drop drop box having isbn number, title of the book, author as its options and users can select one of the options.
 * There will be search box at the bottom of the drop down box. If the user selects isbn number, then the place holder of the search box will be "given an isbn number".
-* If nothing is selected, the users will get a message “Select an attribute”.
 * The place holder changes accordingly to the option selected by the user.
+* If nothing is selected, the users will get a message “Select an option”.
 * As soon as the user searches and click on the search button, the user will be redirected to "/search" page, where user can see the books.
-If the user gives any invalid year or book name or isbn number or author name, the user will get a message “Give valid information”.
+* If the user gives any invalid book name or isbn number or author name, the user will get a message “Give valid information”.
