@@ -7,5 +7,4 @@ When the user clicks on the particular book result  from the search results, the
 * Display the details of the isbn on the web page by rendering to bookpage.html.
 * If there are any reviews related to that isbn in the review table in the database then those details also get displayed on the bookpage.
 # Test Cases
-* Check for the validity of the isbn of the search result selected.
-* Check for the reviews related to the isbn
+Check whether the given ISBN number is valid or not.If it is valid then the book details are displayed otherwise throws the error message "Book is NOT AVAILABLE".
