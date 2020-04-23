@@ -13,3 +13,8 @@ can write their opinion about a book.
       2. If review is not submitted for that particular book: display user the review page with the form(consisting of a 
          rating on a scale of 1 to 5, as well as a text component)
 * Create a review table with ISBN, username, rating, review_txt columns. Whenever the user submits the review a row of the review details must be appended.
+
+### **Testing:**
+* Test case to check whether data is inserted into the table.
+* Test case to retrieve rating and review from the browser.
+* 
