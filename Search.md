@@ -1,7 +1,7 @@
 # Design:
 When a user gets logged into website, the user can search books in the following way:
 * The user will see a drop down box and user should select one of the options from isbn number, title of the book, author.
-* After selecting on one the options, the user can search accordingly in the search box and select a book.
+* After selecting on one the options, the user can search accordingly in the search box and press search button where user can see a books.
 # Implementation:
 * There will a drop drop box having isbn number, title of the book, author as its options and users can select one of the options.
 * There will be search box at the bottom of the drop down box. If the user selects isbn number, then the place holder of the search box will be "given an isbn number".
