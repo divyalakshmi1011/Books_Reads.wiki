@@ -1,3 +1,6 @@
+# Design
+ Whenever the user clicks on the particular search result, he/she will be directed to the web page where the details of the book will be displayed along with reviews if any.
+# Implementation
 When the user clicks on the particular book result  from the search results, then it redirects to /bookpage where the details method gets executed. In this method:
 * Firstly, get the isbn number from the book result.
 * Query the books table from the database for the isbn related details.
